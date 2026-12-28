@@ -96,6 +96,7 @@ html[data-theme="dark"] body{background:#171515}
 }
 
 /* Keep the full campus interface visible in the DoniVerse project card. */
+.work-ibadan-hub .work-preview{background:#ffd00d}
 .work-doniverse .work-preview{background:#e8f0ea}
 .work-doniverse .work-image{aspect-ratio:1348/926}
 /* Touch scrolling remains available when the visitor requests reduced motion. */

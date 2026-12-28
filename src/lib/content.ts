@@ -22,6 +22,17 @@ export const projects = [
     contribution: "Website development · School portals · Online admissions",
   },
   {
+    number: "10",
+    slug: "ibadan-hub",
+    name: "The Ibadan Hub",
+    field: "Advertising / Media",
+    description: "A website for an advertising and media hub in Ibadan, with an animated city gate entrance, the story of the city, and an advert request form that writes the message for customers to send by Instagram or email.",
+    image: "/projects/ibadan-hub.webp",
+    imageAlt: "The Ibadan Hub homepage showing the word Ibadan above Mapo Hall and Cocoa House on a yellow background",
+    href: "https://the-ibadan-hub.vercel.app/",
+    contribution: "Web design · Frontend · Interactive storytelling",
+  },
+  {
     number: "09",
     slug: "doniverse",
     name: "DoniVerse",
